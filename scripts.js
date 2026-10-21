@@ -40,3 +40,29 @@ for (const section of secciones){
         section.style.color = "green";
     })
 };
+
+//3.1
+document.querySelectorAll("img");
+for (const imagen of imagenes){
+    imagen.addEventListener("mouseenter", function(){
+        imagen.setAttribute("src", "assets/abracadabra.gif");
+    })
+};
+
+//3.2
+document.querySelectorAll("p");
+for (const p of parrafos){
+    p.addEventListener("mouseenter", function(){
+        p.style.backgroundColor = "#DEB887";
+        p.style.color = "#00FF00";
+    })
+};
+
+//3.3
+document.querySelectorAll("section");
+for (const section of secciones){
+    section.addEventListener("mouseenter", function(){
+        section.style.backgroundColor = "#98FB98";
+        section.style.color = "#DDA0DD";
+    })
+};
